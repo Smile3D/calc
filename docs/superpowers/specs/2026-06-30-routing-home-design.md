@@ -98,15 +98,16 @@ Replaced entirely with:
 
 ### Active card (route !== null)
 
-- Clickable (`<RouterLink>` or `@click` with `router.push`)
+- Rendered as `<RouterLink :to="card.route">` wrapping the entire card (semantic, keyboard-accessible)
 - Emoji, name, description
 - Hover: subtle `box-shadow` lift
 
 ### Coming-soon card (route === null)
 
+- Rendered as `<div>` (not a link — not interactive)
 - Same visual layout, muted palette (gray emoji/text)
 - "Скоро" badge in top-right corner
-- `cursor: default`, no hover effect, no click handler
+- `cursor: default`, no hover effect
 
 ### Grid layout
 
