@@ -4,12 +4,12 @@ import { CALCULATORS } from '@/types/calculator'
 
 <template>
   <div class="home">
-    <h1 class="home__title">Все калькуляторы</h1>
+    <h1 class="home__title">Всі калькулятори</h1>
 
     <div class="grid">
       <template v-for="calculator in CALCULATORS" :key="calculator.id">
         <RouterLink
-          v-if="calculator.route !== null"
+          v-if="calculator.status === 'available'"
           :to="calculator.route!"
           class="card card--active"
         >
@@ -19,7 +19,7 @@ import { CALCULATORS } from '@/types/calculator'
         </RouterLink>
 
         <div v-else class="card card--soon">
-          <span class="card__badge">Скоро</span>
+          <span class="card__badge">Незабаром</span>
           <span class="card__emoji">{{ calculator.emoji }}</span>
           <span class="card__name">{{ calculator.name }}</span>
           <span class="card__description">{{ calculator.description }}</span>

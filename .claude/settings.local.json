@@ -30,7 +30,8 @@
       "Bash(/Users/sergey/.claude/plugins/cache/claude-plugins-official/superpowers/6.0.3/skills/subagent-driven-development/scripts/review-package 1eab973 *)",
       "Bash(/Users/sergey/.claude/plugins/cache/claude-plugins-official/superpowers/6.0.3/skills/subagent-driven-development/scripts/review-package e66b966 *)",
       "Bash(grep -iA2 \"alias\\\\|paths\\\\|@\")",
-      "Bash(/Users/sergey/.claude/plugins/cache/claude-plugins-official/superpowers/6.0.3/skills/brainstorming/scripts/start-server.sh *)"
+      "Bash(/Users/sergey/.claude/plugins/cache/claude-plugins-official/superpowers/6.0.3/skills/brainstorming/scripts/start-server.sh *)",
+      "Bash(npm test *)"
     ]
   }
 }

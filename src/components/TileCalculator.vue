@@ -20,7 +20,7 @@ function handleTilePresetChange(event: Event): void {
 
     <!-- Room size -->
     <section class="card">
-      <h2 class="card__heading">Размер помещения</h2>
+      <h2 class="card__heading">Розмір приміщення</h2>
 
       <div class="toggle-group">
         <button
@@ -29,7 +29,7 @@ function handleTilePresetChange(event: Event): void {
           :class="{ 'toggle-btn--active': store.mode === 'floor' }"
           @click="store.mode = 'floor'"
         >
-          Пол
+          Підлога
         </button>
         <button
           type="button"
@@ -37,13 +37,13 @@ function handleTilePresetChange(event: Event): void {
           :class="{ 'toggle-btn--active': store.mode === 'walls' }"
           @click="store.mode = 'walls'"
         >
-          Стены
+          Стіни
         </button>
       </div>
 
       <div class="fields-row">
         <label class="field">
-          <span class="field__label">Длина (м)</span>
+          <span class="field__label">Довжина (м)</span>
           <input
             v-model.number="store.roomLength"
             type="number"
@@ -65,7 +65,7 @@ function handleTilePresetChange(event: Event): void {
         </label>
 
         <label v-if="store.mode === 'walls'" class="field">
-          <span class="field__label">Высота (м)</span>
+          <span class="field__label">Висота (м)</span>
           <input
             v-model.number="store.roomHeight"
             type="number"
@@ -83,7 +83,7 @@ function handleTilePresetChange(event: Event): void {
           :class="{ 'toggle-btn--active': store.wallScope === 'all' }"
           @click="store.wallScope = 'all'"
         >
-          Все стены
+          Всі стіни
         </button>
         <button
           type="button"
@@ -91,21 +91,21 @@ function handleTilePresetChange(event: Event): void {
           :class="{ 'toggle-btn--active': store.wallScope === 'one' }"
           @click="store.wallScope = 'one'"
         >
-          Одна стена
+          Одна стіна
         </button>
       </div>
     </section>
 
     <!-- Openings -->
     <section class="card">
-      <h2 class="card__heading">Проёмы (двери, окна)</h2>
+      <h2 class="card__heading">Прорізи (двері, вікна)</h2>
 
       <p v-if="store.mode === 'floor'" class="hint">
-        В режиме «Пол» проёмы не вычитаются из площади.
+        У режимі «Підлога» прорізи не вираховуються з площі.
       </p>
 
       <div v-if="store.isOpeningsExceedingArea" class="warning">
-        Суммарная площадь проёмов превышает площадь помещения — чистая площадь принята равной 0.
+        Сумарна площа прорізів перевищує площу приміщення — чиста площа прийнята рівною 0.
       </div>
 
       <div
@@ -124,7 +124,7 @@ function handleTilePresetChange(event: Event): void {
           />
         </label>
         <label class="field">
-          <span class="field__label">Высота (м)</span>
+          <span class="field__label">Висота (м)</span>
           <input
             v-model.number="opening.height"
             type="number"
@@ -136,7 +136,7 @@ function handleTilePresetChange(event: Event): void {
         <button
           type="button"
           class="btn-remove"
-          aria-label="Удалить проём"
+          aria-label="Видалити проріз"
           @click="store.removeOpening(opening.id)"
         >
           ✕
@@ -144,13 +144,13 @@ function handleTilePresetChange(event: Event): void {
       </div>
 
       <button type="button" class="btn-outline" @click="store.addOpening()">
-        + Добавить проём
+        + Додати проріз
       </button>
     </section>
 
     <!-- Tile size -->
     <section class="card">
-      <h2 class="card__heading">Размер плитки</h2>
+      <h2 class="card__heading">Розмір плитки</h2>
 
       <label class="field">
         <span class="field__label">Формат</span>
@@ -181,7 +181,7 @@ function handleTilePresetChange(event: Event): void {
           />
         </label>
         <label class="field">
-          <span class="field__label">Длина (см)</span>
+          <span class="field__label">Довжина (см)</span>
           <input
             v-model.number="store.tileLength"
             type="number"
@@ -195,7 +195,7 @@ function handleTilePresetChange(event: Event): void {
 
     <!-- Laying pattern -->
     <section class="card">
-      <h2 class="card__heading">Схема укладки</h2>
+      <h2 class="card__heading">Схема укладання</h2>
 
       <div class="toggle-group">
         <button
@@ -204,7 +204,7 @@ function handleTilePresetChange(event: Event): void {
           :class="{ 'toggle-btn--active': store.layingPattern === 'straight' }"
           @click="store.setLayingPattern('straight')"
         >
-          Прямая
+          Пряма
         </button>
         <button
           type="button"
@@ -212,14 +212,14 @@ function handleTilePresetChange(event: Event): void {
           :class="{ 'toggle-btn--active': store.layingPattern === 'diagonal' }"
           @click="store.setLayingPattern('diagonal')"
         >
-          Диагональная
+          Діагональна
         </button>
       </div>
     </section>
 
     <!-- Reserve -->
     <section class="card">
-      <h2 class="card__heading">Запас на подрезку</h2>
+      <h2 class="card__heading">Запас на підрізання</h2>
 
       <div class="btn-group">
         <button
@@ -243,36 +243,36 @@ function handleTilePresetChange(event: Event): void {
 
       <dl class="result-list">
         <div class="result-row">
-          <dt>Площадь помещения</dt>
+          <dt>Площа приміщення</dt>
           <dd>{{ store.roomArea.toFixed(2) }} м²</dd>
         </div>
         <div v-if="store.mode === 'walls'" class="result-row result-row--secondary">
-          <dt>Площадь проёмов</dt>
+          <dt>Площа прорізів</dt>
           <dd>{{ store.totalOpeningsArea.toFixed(2) }} м²</dd>
         </div>
         <div class="result-row">
-          <dt>Чистая площадь</dt>
+          <dt>Чиста площа</dt>
           <dd>{{ store.netArea.toFixed(2) }} м²</dd>
         </div>
         <div class="result-row result-row--secondary">
-          <dt>Площадь одной плитки</dt>
+          <dt>Площа однієї плитки</dt>
           <dd>{{ store.tileAreaM2.toFixed(4) }} м²</dd>
         </div>
         <div class="result-row result-row--secondary">
-          <dt>Плиток без запаса</dt>
+          <dt>Плиток без запасу</dt>
           <dd>{{ Math.ceil(store.tilesWithoutReserve) }} шт.</dd>
         </div>
       </dl>
 
       <div class="result-total">
         <span class="result-total__label">
-          Итого с запасом {{ store.reservePercent }}%
+          Разом із запасом {{ store.reservePercent }}%
         </span>
         <span class="result-total__value">{{ store.tilesTotal }} шт.</span>
       </div>
 
       <button type="button" class="btn-reset" @click="store.reset()">
-        Сбросить
+        Скинути
       </button>
     </section>
   </div>

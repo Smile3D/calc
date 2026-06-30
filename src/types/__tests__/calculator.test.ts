@@ -2,18 +2,40 @@ import { describe, expect, it } from 'vitest'
 import { CALCULATORS } from '../calculator'
 
 describe('CALCULATORS', () => {
-  it('contains exactly 5 calculators', () => {
-    expect(CALCULATORS).toHaveLength(5)
+  it('contains exactly 11 calculators', () => {
+    expect(CALCULATORS).toHaveLength(11)
   })
 
-  it('has tile as the only active calculator with route /tile', () => {
+  it('has tile calculator with route /tile', () => {
     const tileCalculator = CALCULATORS.find((calculator) => calculator.id === 'tile')
     expect(tileCalculator?.route).toBe('/tile')
   })
 
-  it('has exactly 4 coming-soon calculators', () => {
-    const comingSoonCalculators = CALCULATORS.filter((calculator) => calculator.route === null)
-    expect(comingSoonCalculators).toHaveLength(4)
+  it('has wallpaper calculator with route /wallpaper', () => {
+    const wallpaperCalculator = CALCULATORS.find((calculator) => calculator.id === 'wallpaper')
+    expect(wallpaperCalculator?.route).toBe('/wallpaper')
+  })
+
+  it('has paint calculator with route /paint', () => {
+    const paintCalculator = CALCULATORS.find((calculator) => calculator.id === 'paint')
+    expect(paintCalculator?.route).toBe('/paint')
+  })
+
+  it('has laminate calculator with route /laminate', () => {
+    const laminateCalculator = CALCULATORS.find((calculator) => calculator.id === 'laminate')
+    expect(laminateCalculator?.route).toBe('/laminate')
+  })
+
+  it('has plaster calculator with route /plaster', () => {
+    const plasterCalculator = CALCULATORS.find((calculator) => calculator.id === 'plaster')
+    expect(plasterCalculator?.route).toBe('/plaster')
+  })
+
+  it('has exactly 6 coming-soon calculators', () => {
+    const comingSoonCalculators = CALCULATORS.filter(
+      (calculator) => calculator.status === 'coming-soon',
+    )
+    expect(comingSoonCalculators).toHaveLength(6)
   })
 
   it('all entries have id, name, description, and emoji', () => {

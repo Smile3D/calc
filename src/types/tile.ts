@@ -22,12 +22,12 @@ export interface ReserveOption {
 }
 
 export const TILE_PRESETS: TilePresetOption[] = [
-  { label: '20×30 (настенная)', value: '20x30', widthCm: 20, lengthCm: 30 },
-  { label: '30×30 (напольная)', value: '30x30', widthCm: 30, lengthCm: 30 },
-  { label: '40×40 (напольная)', value: '40x40', widthCm: 40, lengthCm: 40 },
-  { label: '30×60 (керамогранит)', value: '30x60', widthCm: 30, lengthCm: 60 },
-  { label: '60×60 (керамогранит)', value: '60x60', widthCm: 60, lengthCm: 60 },
-  { label: 'Свой размер', value: 'custom', widthCm: 0, lengthCm: 0 },
+  { label: '20×30 (настінна)', value: '20x30', widthCm: 20, lengthCm: 30 },
+  { label: '30×30 (підлогова)', value: '30x30', widthCm: 30, lengthCm: 30 },
+  { label: '40×40 (підлогова)', value: '40x40', widthCm: 40, lengthCm: 40 },
+  { label: '30×60 (керамограніт)', value: '30x60', widthCm: 30, lengthCm: 60 },
+  { label: '60×60 (керамограніт)', value: '60x60', widthCm: 60, lengthCm: 60 },
+  { label: 'Свій розмір', value: 'custom', widthCm: 0, lengthCm: 0 },
 ]
 
 export const STRAIGHT_RESERVE_OPTIONS: ReserveOption[] = [

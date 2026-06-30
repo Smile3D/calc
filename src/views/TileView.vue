@@ -5,7 +5,7 @@ import TileCalculator from '@/components/TileCalculator.vue'
 <template>
   <div class="tile-view">
     <header class="header">
-      <RouterLink to="/" class="header__back">← Все калькуляторы</RouterLink>
+      <RouterLink to="/" class="header__back">← Всі калькулятори</RouterLink>
       <span class="header__title">Плитка</span>
     </header>
 
