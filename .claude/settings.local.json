@@ -3,7 +3,20 @@
     "allow": [
       "Bash(git init *)",
       "Bash(git add *)",
-      "Bash(git commit *)"
+      "Bash(git commit *)",
+      "Bash(/Users/sergey/.claude/plugins/cache/claude-plugins-official/superpowers/6.0.3/skills/subagent-driven-development/scripts/task-brief *)",
+      "Bash(npm install *)",
+      "Bash(timeout 10 npm run dev)",
+      "Bash(npm run *)",
+      "Bash(kill %1)",
+      "Bash(npm list *)",
+      "Bash(npx vitest *)",
+      "Bash(/Users/sergey/.claude/plugins/cache/claude-plugins-official/superpowers/6.0.3/skills/subagent-driven-development/scripts/review-package 5495eb6b5892c3c959728e6a282dc6a60653dfae *)",
+      "Bash(npx vue-tsc *)",
+      "Bash(/Users/sergey/.claude/plugins/cache/claude-plugins-official/superpowers/6.0.3/skills/subagent-driven-development/scripts/review-package c64671bd017626cd69c6e0fb89d312e1948d53e6 *)",
+      "Bash(node *)",
+      "Bash(/Users/sergey/.claude/plugins/cache/claude-plugins-official/superpowers/6.0.3/skills/subagent-driven-development/scripts/review-package 7048228a3a3fe0131b2b4372168d811ed6196563 *)",
+      "Bash(pkill -f \"npm run dev\")"
     ]
   }
 }
