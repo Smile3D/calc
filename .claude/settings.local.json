@@ -16,7 +16,21 @@
       "Bash(/Users/sergey/.claude/plugins/cache/claude-plugins-official/superpowers/6.0.3/skills/subagent-driven-development/scripts/review-package c64671bd017626cd69c6e0fb89d312e1948d53e6 *)",
       "Bash(node *)",
       "Bash(/Users/sergey/.claude/plugins/cache/claude-plugins-official/superpowers/6.0.3/skills/subagent-driven-development/scripts/review-package 7048228a3a3fe0131b2b4372168d811ed6196563 *)",
-      "Bash(pkill -f \"npm run dev\")"
+      "Bash(pkill -f \"npm run dev\")",
+      "Bash(/Users/sergey/.claude/plugins/cache/claude-plugins-official/superpowers/6.0.3/skills/subagent-driven-development/scripts/review-package 80fed786738d3993c67cddc24459692bd3558b7a *)",
+      "Bash(echo \"PID=$!\")",
+      "Bash(curl -s http://localhost:5173/)",
+      "Bash(npx playwright *)",
+      "Bash(pkill -f \"vite\")",
+      "Bash(/Users/sergey/.claude/plugins/cache/claude-plugins-official/superpowers/6.0.3/skills/subagent-driven-development/scripts/review-package 16c7ce37064f445fc7d50b62be93f7d2c341c3c6 *)",
+      "Bash(echo \"EXIT: $?\")",
+      "Bash(/Users/sergey/.claude/plugins/cache/claude-plugins-official/superpowers/6.0.3/skills/subagent-driven-development/scripts/review-package 12e39e7d6d0cdc0811b8a8eb30ad9c08ddcdfd86 *)",
+      "Bash(/Users/sergey/.claude/plugins/cache/claude-plugins-official/superpowers/6.0.3/skills/subagent-driven-development/scripts/review-package 1eab973df0c7164050527714a537a298e29dfe08 *)",
+      "Bash(npm uninstall *)",
+      "Bash(/Users/sergey/.claude/plugins/cache/claude-plugins-official/superpowers/6.0.3/skills/subagent-driven-development/scripts/review-package 1eab973 *)",
+      "Bash(/Users/sergey/.claude/plugins/cache/claude-plugins-official/superpowers/6.0.3/skills/subagent-driven-development/scripts/review-package e66b966 *)",
+      "Bash(grep -iA2 \"alias\\\\|paths\\\\|@\")",
+      "Bash(/Users/sergey/.claude/plugins/cache/claude-plugins-official/superpowers/6.0.3/skills/brainstorming/scripts/start-server.sh *)"
     ]
   }
 }

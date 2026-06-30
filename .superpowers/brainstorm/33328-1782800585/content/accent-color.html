@@ -1,0 +1,86 @@
+<h2>Выбор акцентного цвета</h2>
+<p class="subtitle">Цвет используется для активных кнопок, hover на карточках и фокуса инпутов</p>
+
+<div class="cards">
+  <div class="card" data-choice="blue" onclick="toggleSelect(this)">
+    <div class="card-image" style="padding: 1.25rem; background: #f8faff; display: flex; flex-direction: column; gap: 0.75rem;">
+      <!-- Card mockup -->
+      <div style="background: #fff; border: 1px solid #e5e5e5; border-radius: 10px; padding: 1rem; display: flex; flex-direction: column; gap: 0.5rem;">
+        <div style="width: 2rem; height: 2rem; background: #f0f0f0; border-radius: 6px; font-size: 1.25rem; display: flex; align-items: center; justify-content: center;">🟦</div>
+        <div style="font-size: 0.85rem; font-weight: 600; color: #1a1a1a;">Плитка</div>
+        <div style="font-size: 0.72rem; color: #888;">Расчёт количества плитки</div>
+      </div>
+      <!-- Toggle buttons -->
+      <div style="display: inline-flex; border: 1px solid #e0e0e0; border-radius: 7px; overflow: hidden; width: fit-content;">
+        <div style="padding: 0.35rem 0.9rem; background: #2563EB; color: #fff; font-size: 0.8rem; font-weight: 500;">Пол</div>
+        <div style="padding: 0.35rem 0.9rem; background: #fafafa; color: #555; font-size: 0.8rem; border-left: 1px solid #e0e0e0;">Стены</div>
+      </div>
+      <!-- Input with blue focus -->
+      <div style="display: flex; flex-direction: column; gap: 0.25rem;">
+        <span style="font-size: 0.72rem; color: #888;">Длина (м)</span>
+        <div style="padding: 0.45rem 0.6rem; border: 2px solid #2563EB; border-radius: 6px; font-size: 0.85rem; background: #fff; color: #1a1a1a;">3.50</div>
+      </div>
+      <!-- Result accent -->
+      <div style="display: flex; justify-content: space-between; align-items: baseline; padding-top: 0.5rem; border-top: 1px solid #f0f0f0;">
+        <span style="font-size: 0.8rem; color: #666;">Итого</span>
+        <span style="font-size: 1.75rem; font-weight: 700; color: #2563EB;">110 шт.</span>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>Синий — Blue 600</h3>
+      <p>#2563EB · Классика, доверие, строительная тема</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="indigo" onclick="toggleSelect(this)">
+    <div class="card-image" style="padding: 1.25rem; background: #f8f8ff; display: flex; flex-direction: column; gap: 0.75rem;">
+      <div style="background: #fff; border: 1px solid #e5e5e5; border-radius: 10px; padding: 1rem; display: flex; flex-direction: column; gap: 0.5rem;">
+        <div style="width: 2rem; height: 2rem; background: #f0f0f0; border-radius: 6px; font-size: 1.25rem; display: flex; align-items: center; justify-content: center;">🟦</div>
+        <div style="font-size: 0.85rem; font-weight: 600; color: #1a1a1a;">Плитка</div>
+        <div style="font-size: 0.72rem; color: #888;">Расчёт количества плитки</div>
+      </div>
+      <div style="display: inline-flex; border: 1px solid #e0e0e0; border-radius: 7px; overflow: hidden; width: fit-content;">
+        <div style="padding: 0.35rem 0.9rem; background: #4F46E5; color: #fff; font-size: 0.8rem; font-weight: 500;">Пол</div>
+        <div style="padding: 0.35rem 0.9rem; background: #fafafa; color: #555; font-size: 0.8rem; border-left: 1px solid #e0e0e0;">Стены</div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 0.25rem;">
+        <span style="font-size: 0.72rem; color: #888;">Длина (м)</span>
+        <div style="padding: 0.45rem 0.6rem; border: 2px solid #4F46E5; border-radius: 6px; font-size: 0.85rem; background: #fff; color: #1a1a1a;">3.50</div>
+      </div>
+      <div style="display: flex; justify-content: space-between; align-items: baseline; padding-top: 0.5rem; border-top: 1px solid #f0f0f0;">
+        <span style="font-size: 0.8rem; color: #666;">Итого</span>
+        <span style="font-size: 1.75rem; font-weight: 700; color: #4F46E5;">110 шт.</span>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>Индиго — Indigo 600</h3>
+      <p>#4F46E5 · Современно, технологично, premium ощущение</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="teal" onclick="toggleSelect(this)">
+    <div class="card-image" style="padding: 1.25rem; background: #f0fdfa; display: flex; flex-direction: column; gap: 0.75rem;">
+      <div style="background: #fff; border: 1px solid #e5e5e5; border-radius: 10px; padding: 1rem; display: flex; flex-direction: column; gap: 0.5rem;">
+        <div style="width: 2rem; height: 2rem; background: #f0f0f0; border-radius: 6px; font-size: 1.25rem; display: flex; align-items: center; justify-content: center;">🟦</div>
+        <div style="font-size: 0.85rem; font-weight: 600; color: #1a1a1a;">Плитка</div>
+        <div style="font-size: 0.72rem; color: #888;">Расчёт количества плитки</div>
+      </div>
+      <div style="display: inline-flex; border: 1px solid #e0e0e0; border-radius: 7px; overflow: hidden; width: fit-content;">
+        <div style="padding: 0.35rem 0.9rem; background: #0D9488; color: #fff; font-size: 0.8rem; font-weight: 500;">Пол</div>
+        <div style="padding: 0.35rem 0.9rem; background: #fafafa; color: #555; font-size: 0.8rem; border-left: 1px solid #e0e0e0;">Стены</div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 0.25rem;">
+        <span style="font-size: 0.72rem; color: #888;">Длина (м)</span>
+        <div style="padding: 0.45rem 0.6rem; border: 2px solid #0D9488; border-radius: 6px; font-size: 0.85rem; background: #fff; color: #1a1a1a;">3.50</div>
+      </div>
+      <div style="display: flex; justify-content: space-between; align-items: baseline; padding-top: 0.5rem; border-top: 1px solid #f0f0f0;">
+        <span style="font-size: 0.8rem; color: #666;">Итого</span>
+        <span style="font-size: 1.75rem; font-weight: 700; color: #0D9488;">110 шт.</span>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>Teal — Teal 600</h3>
+      <p>#0D9488 · Свежо, немного нестандартно, выделяется</p>
+    </div>
+  </div>
+</div>

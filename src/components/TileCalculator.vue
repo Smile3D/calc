@@ -301,7 +301,7 @@ function handleTilePresetChange(event: Event): void {
 }
 
 .card--result {
-  border-color: #1a1a1a;
+  border-color: var(--color-accent);
 }
 
 .card__heading {
@@ -352,7 +352,7 @@ function handleTilePresetChange(event: Event): void {
 .field__input:focus,
 .field__select:focus {
   outline: none;
-  border-color: #1a1a1a;
+  border-color: var(--color-accent);
   background: #fff;
 }
 
@@ -385,7 +385,7 @@ function handleTilePresetChange(event: Event): void {
 }
 
 .toggle-btn--active {
-  background: #1a1a1a;
+  background: var(--color-accent);
   color: #fff;
 }
 
@@ -429,7 +429,8 @@ function handleTilePresetChange(event: Event): void {
 }
 
 .btn-outline:hover {
-  border-color: #999;
+  border-color: var(--color-accent);
+  color: var(--color-accent);
 }
 
 /* Preset buttons */
@@ -451,8 +452,8 @@ function handleTilePresetChange(event: Event): void {
 }
 
 .btn-preset--active {
-  background: #1a1a1a;
-  border-color: #1a1a1a;
+  background: var(--color-accent);
+  border-color: var(--color-accent);
   color: #fff;
 }
 
@@ -518,7 +519,7 @@ function handleTilePresetChange(event: Event): void {
 .result-total__value {
   font-size: 2.25rem;
   font-weight: 700;
-  color: #1a1a1a;
+  color: var(--color-accent);
   line-height: 1;
 }
 

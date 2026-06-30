@@ -64,12 +64,13 @@ import { CALCULATORS } from '@/types/calculator'
 }
 
 .card--active {
-  transition: box-shadow 0.15s, border-color 0.15s;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
 }
 
 .card--active:hover {
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-  border-color: #ccc;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px var(--color-accent-shadow);
+  border-color: var(--color-accent);
 }
 
 .card--soon {
@@ -86,8 +87,8 @@ import { CALCULATORS } from '@/types/calculator'
   letter-spacing: 0.04em;
   color: #aaa;
   background: #f5f5f5;
-  border-radius: 4px;
-  padding: 0.15rem 0.4rem;
+  border-radius: 100px;
+  padding: 0.2rem 0.5rem;
 }
 
 .card__emoji {
